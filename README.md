@@ -1,4 +1,4 @@
 # github-demo
 This is my first Repository.
 <br>
-Author - Haseeb
+Author - Haseeb (github)
